@@ -1,6 +1,6 @@
 # 🎄 Christmas in the Stars | 星河圣诞
 
-*、A little Christmas miracle born from stardust.
+A little Christmas miracle born from stardust.
 ![Christmas in the Stars](preview.png)
 
 一棵诞生于银河星尘中的圣诞树。
@@ -22,8 +22,8 @@
 
 ## 🚀 How to use | 如何使用
 
-1. 点击仓库上方绿色的 **Code** 按钮。
-2. 选择 **Download ZIP**。
+1. 点击仓库上方绿色的 Code 按钮。
+2. 选择 Download ZIP。
 3. 下载并解压文件。
 4. 使用 Chrome 或 Edge 浏览器打开 `Blue_Galaxy_Christmas_V22.html`。
 5. 点击「点亮圣诞树」，开启你的星河之旅。
