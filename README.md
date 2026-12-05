@@ -1,6 +1,7 @@
 # 🎄 Christmas in the Stars | 星河圣诞
 
-*A little Christmas miracle born from stardust.*
+*、A little Christmas miracle born from stardust.
+![Christmas in the Stars](preview.png)
 
 一棵诞生于银河星尘中的圣诞树。
 
